@@ -1,0 +1,38 @@
+/* 游戏主题色彩系统 */
+$color-bg-deep: #0a0a1a;        /* 深色背景 */
+$color-bg-card: #141428;        /* 卡片背景 */
+$color-bg-dialog: #1a1a35;      /* 对话框背景 */
+$color-bg-memory: #1a0a20;      /* 回忆场景背景 */
+
+$color-text-primary: #e8e0d8;   /* 主文本色 */
+$color-text-secondary: #a89e94; /* 次要文本 */
+$color-text-dim: #6a6270;       /* 暗淡文本 */
+
+$color-accent-warm: #e8a87c;    /* 暖色调强调 - 好感度 */
+$color-accent-cool: #7caae8;    /* 冷色调强调 - 心结值 */
+$color-accent-gold: #d4a574;    /* 金色点缀 */
+$color-accent-memory: #c48aff;  /* 回忆紫 */
+
+$color-male: #7caae8;           /* 男主色 */
+$color-female: #e8a8c8;         /* 女主色 */
+$color-npc: #a8c8a8;            /* NPC色 */
+$color-inner: #c8b898;          /* 内心独白色 */
+
+/* 数值变化提示色 */
+$color-up: #8bc88a;             /* 数值上升 */
+$color-down: #c88a8a;           /* 数值下降 */
+
+/* 字体大小 */
+$font-xs: 22rpx;
+$font-sm: 26rpx;
+$font-md: 30rpx;
+$font-lg: 36rpx;
+$font-xl: 44rpx;
+$font-title: 56rpx;
+
+/* 间距 */
+$spacing-xs: 10rpx;
+$spacing-sm: 16rpx;
+$spacing-md: 24rpx;
+$spacing-lg: 36rpx;
+$spacing-xl: 48rpx;

@@ -1,0 +1,37 @@
+{
+  "name": "夏末未接来电",
+  "appid": "__UNI__SUMMERCALL",
+  "description": "青春期遗憾的二次抉择 文字点击式互动情感模拟游戏",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "app-plus": {
+    "modules": {},
+    "distribute": {
+      "android": {
+        "permissions": []
+      },
+      "ios": {},
+      "sdkConfigs": {}
+    }
+  },
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "postcss": true,
+      "minified": true
+    },
+    "usingComponents": true,
+    "optimization": {
+      "subPackages": true
+    }
+  },
+  "h5": {
+    "title": "夏末未接来电",
+    "router": {
+      "mode": "hash"
+    }
+  }
+}

@@ -1,0 +1,385 @@
+/**
+ * 线索收集库 - 全部24条核心线索定义
+ * 
+ * 线索分类：
+ *   male   - 男主视角专属线索（12条）
+ *   female - 女主视角专属线索（12条）
+ *   common - 公共线索（双视角均可解锁）
+ * 
+ * 线索获取渠道：
+ *   item     - 场景物品点击
+ *   memory   - 回忆碎片解锁
+ *   dialogue - 隐藏对话触发
+ */
+
+const cluesData = [
+  // ==================== 男主视角专属线索 ====================
+  {
+    id: 'clue_cold_war_hallway',
+    name: '走廊上的沉默',
+    description: '高三冷战期间，苏晚在走廊拦住林屿想要一个解释，却只得到了他面无表情的转身离开。她不知道的是，他在转角停留了很久，听到了她的哭声。',
+    category: 'male',
+    chapter: '序章',
+    source: 'memory',
+    sourceHint: '序章 · 电梯口选择「回避」触发回忆',
+    icon: '🚶',
+  },
+  {
+    id: 'clue_mafanle',
+    name: '「麻烦了」与「麻烦啦」',
+    description: '苏晚发消息的结尾从「麻烦啦」变成了「麻烦了」。一字之差，四年的距离。高中时每张纸条的「麻烦啦」是只属于他们的暗号，现在那个语气词被正式的句号取代了。',
+    category: 'male',
+    chapter: '第一卷',
+    source: 'item',
+    sourceHint: '第一卷 · 点击桌上的咖啡杯',
+    icon: '☕',
+  },
+  {
+    id: 'clue_sea_promise',
+    name: '未实现的看海约定',
+    description: '高三晚自习，林屿递了一张纸条：「高考完了我们去看海吧。就我们两个。」苏晚认真回复：「好！说好了不许反悔。」那张纸条被林屿夹在课本里保存至今，约定却永远停留在了纸上。',
+    category: 'male',
+    chapter: '第一卷',
+    source: 'memory',
+    sourceHint: '第一卷 · 选择「主动加好友」触发回忆',
+    icon: '🌊',
+  },
+  {
+    id: 'clue_grandma_illness',
+    name: '奶奶的病危通知',
+    description: '高考前，林屿的奶奶被查出肺癌，家里倾尽积蓄准备手术。巨大的经济压力让他崩溃，觉得自己配不上苏晚，开始刻意疏远她，却从未说出真相。',
+    category: 'male',
+    chapter: '第三卷',
+    source: 'memory',
+    sourceHint: '第三卷 · 解锁真相回忆',
+    icon: '🏥',
+  },
+  {
+    id: 'clue_mother_talk',
+    name: '苏晚母亲的约谈',
+    description: '百日誓师后，苏晚的母亲私下约见林屿，直言「你家境普通，别耽误苏晚的人生」，甚至威胁要找学校处分。这番话彻底击垮了林屿的自信心。',
+    category: 'male',
+    chapter: '第三卷',
+    source: 'dialogue',
+    sourceHint: '第三卷 · 真相对峙时主动坦白',
+    icon: '💔',
+  },
+  {
+    id: 'clue_missed_note',
+    name: '没来得及回复的纸条',
+    description: '苏晚写纸条质问林屿为什么疏远自己，林屿刚看到纸条就接到医院电话——奶奶病情恶化需要紧急手术。等他回到学校已是三天后，他选择了继续沉默。',
+    category: 'male',
+    chapter: '第三卷',
+    source: 'memory',
+    sourceHint: '第三卷 · 核心真相回忆解锁',
+    icon: '📝',
+  },
+  {
+    id: 'clue_breakup_letter',
+    name: '迟到的分手信',
+    description: '高考前一周，苏晚写下分手信夹在林屿的数学练习册里。林屿看到信时已是高考结束后，苏晚已被父母带去北京，微信也将他拉黑。他错过了最后的解释机会。',
+    category: 'male',
+    chapter: '第四卷',
+    source: 'memory',
+    sourceHint: '第四卷 · 真相大白回忆',
+    icon: '✉️',
+  },
+  {
+    id: 'clue_scholarship',
+    name: '全额奖学金的无奈',
+    description: '林屿原本想考北京的学校追随苏晚，但奶奶手术花光了家里积蓄，他只能选择本地大学的全额奖学金。四年间他无数次想加回苏晚的微信，却始终没有勇气。',
+    category: 'male',
+    chapter: '第四卷',
+    source: 'dialogue',
+    sourceHint: '第四卷 · 真相对峙对话',
+    icon: '🎓',
+  },
+  {
+    id: 'clue_star_necklace',
+    name: '迟到四年的星星项链',
+    description: '高考后林屿准备了一条星星吊坠项链作为毕业礼物，想亲手送给苏晚，却再也没有机会。这条项链在他的抽屉里放了整整四年。',
+    category: 'male',
+    chapter: '第五卷',
+    source: 'dialogue',
+    sourceHint: '第五卷 · 真结局专属',
+    icon: '⭐',
+  },
+  {
+    id: 'clue_passing_notes',
+    name: '传纸条的秘密暗号',
+    description: '高二晚自习，苏晚递来纸条「麻烦啦」，林屿在背面画了笑脸写「不麻烦」。从此她的纸条结尾永远是「麻烦啦」，他的回复永远是「不麻烦」——那是只有他们才懂的暗号。',
+    category: 'male',
+    chapter: '第一卷',
+    source: 'memory',
+    sourceHint: '第一卷 · 由「麻烦了」触发固定回忆',
+    icon: '📃',
+  },
+  {
+    id: 'clue_basketball_cheer',
+    name: '篮球赛的加油纸条',
+    description: '每次校际篮球赛，苏晚都会偷偷在林屿的球鞋里塞一张小纸条，写着「加油！今天也要帅帅地赢哦——苏晚」。他把每一张都收在了球鞋盒里。',
+    category: 'male',
+    chapter: '第二卷',
+    source: 'item',
+    sourceHint: '第二卷 · 点击办公室篮球摆件',
+    icon: '🏀',
+  },
+  {
+    id: 'clue_hot_cocoa',
+    name: '冬天的热可可',
+    description: '高二冬天，林屿每天早上会偷偷在苏晚桌上放一杯热可可，假装不是自己买的。直到苏晚偷偷早到躲在门后抓到了他，两个人都红了脸。',
+    category: 'male',
+    chapter: '第二卷',
+    source: 'memory',
+    sourceHint: '第二卷 · 加班夜买粥触发回忆',
+    icon: '🍫',
+  },
+
+  // ==================== 女主视角专属线索 ====================
+  {
+    id: 'clue_stray_cat',
+    name: '流浪猫的秘密',
+    description: '高中时林屿在学校后门捡了一只流浪猫，他们一起喂过它。后来林屿把猫带回了家，现在他的微信头像还是一只猫——虽然换了一只，但苏晚一眼就认出了那份熟悉。',
+    category: 'female',
+    chapter: '第一卷',
+    source: 'item',
+    sourceHint: '第一卷 · 点击项目群消息',
+    icon: '🐱',
+  },
+  {
+    id: 'clue_blocked_wechat',
+    name: '拉黑背后的眼泪',
+    description: '高考结束那天晚上，苏晚哭着拉黑了林屿的微信，删掉了所有聊天记录，却删不掉那些纸条——她把它们锁在了日记本里。之后四年换了三部手机，从未解除过黑名单。',
+    category: 'female',
+    chapter: '第一卷',
+    source: 'memory',
+    sourceHint: '第一卷 · 选择「拒绝加好友」触发回忆',
+    icon: '🚫',
+  },
+  {
+    id: 'clue_sea_avatar',
+    name: '海的头像',
+    description: '苏晚的微信头像一直是那片海——他们约定要一起去看的、有灯塔的那片海。四年了她换过无数次心情，唯独没换过这个头像。她告诉自己已经忘了他，可头像出卖了她。',
+    category: 'female',
+    chapter: '第一卷',
+    source: 'memory',
+    sourceHint: '第一卷 · 选择「拒绝加好友」触发回忆',
+    icon: '🖼️',
+  },
+  {
+    id: 'clue_bestie_photo',
+    name: '闺蜜发来的照片',
+    description: '高三一模后，闺蜜拍到林屿和一个女生在商场买奶茶的照片发给苏晚，说「林屿和别的女生在一起了」。苏晚彻底崩溃，却不知道那个女生是林屿从老家来的表妹。',
+    category: 'female',
+    chapter: '第三卷',
+    source: 'memory',
+    sourceHint: '第三卷 · 闺蜜来访触发回忆',
+    icon: '📸',
+  },
+  {
+    id: 'clue_parent_pressure',
+    name: '父母的高压控制',
+    description: '苏晚一模失利后被父母严厉禁足，严禁和林屿来往。她想找林屿倾诉却只得到冷淡回应，在父母的高压和林屿的疏远之间，她彻底陷入了孤立无援的绝望。',
+    category: 'female',
+    chapter: '第三卷',
+    source: 'dialogue',
+    sourceHint: '第三卷 · 争执时脱口而出',
+    icon: '🔒',
+  },
+  {
+    id: 'clue_forced_university',
+    name: '被改写的志愿表',
+    description: '苏晚本来想填本地的985留在林屿身边，却被父母逼着修改成北大志愿，最终压线录取。她坐在去北京的火车上，看着窗外倒退的城市，一个人哭了一路。',
+    category: 'female',
+    chapter: '第四卷',
+    source: 'dialogue',
+    sourceHint: '第四卷 · 真相对峙对话',
+    icon: '📋',
+  },
+  {
+    id: 'clue_unsent_apology',
+    name: '写了又撕的道歉信',
+    description: '高考后苏晚写了无数封想发给林屿的道歉信，每一封都写了又撕、撕了又写，最终没有一封发出去。这些信纸被她夹在了日记本最后一页。',
+    category: 'female',
+    chapter: '第五卷',
+    source: 'dialogue',
+    sourceHint: '第五卷 · 真结局专属',
+    icon: '💌',
+  },
+  {
+    id: 'clue_diary_notes',
+    name: '日记本里的纸条',
+    description: '拉黑微信、删掉聊天记录后，苏晚把林屿给她传的每一张纸条都锁在了日记本里。四年来她从未打开过那个日记本，却也从未舍得扔掉。',
+    category: 'female',
+    chapter: '第二卷',
+    source: 'item',
+    sourceHint: '第二卷 · 点击同学聚会旧物',
+    icon: '📔',
+  },
+  {
+    id: 'clue_sleepless_nights',
+    name: '高考前的失眠夜',
+    description: '高考前一周，苏晚每天只能睡两三个小时。她不是因为紧张，而是因为想不通——为什么林屿会变成这样？为什么他连一个解释都不愿意给？',
+    category: 'female',
+    chapter: '第四卷',
+    source: 'memory',
+    sourceHint: '第四卷 · 真相大白回忆',
+    icon: '🌙',
+  },
+  {
+    id: 'clue_stomach_medicine',
+    name: '记忆里的胃药',
+    description: '加班夜林屿买来热粥和胃药，苏晚一眼认出了那个牌子——和高中时他总给她带的一模一样。四年过去了，他还记得她吃哪个牌子的胃药。',
+    category: 'female',
+    chapter: '第二卷',
+    source: 'item',
+    sourceHint: '第二卷 · 加班夜点击胃药',
+    icon: '💊',
+  },
+  {
+    id: 'clue_english_notes',
+    name: '补英语的课后时光',
+    description: '高中时苏晚偷偷帮林屿补英语短板，每周三放学后在图书馆角落，她一字一句地教他背单词。那是他们之间最安静也最温暖的秘密。',
+    category: 'female',
+    chapter: '第二卷',
+    source: 'memory',
+    sourceHint: '第二卷 · 同学聚会触发回忆',
+    icon: '📖',
+  },
+]
+
+/**
+ * 回忆碎片定义
+ * 关联已解锁的回忆碎片，供线索库中回顾使用
+ */
+const memoriesData = [
+  {
+    id: 'memory_first_meet',
+    name: '初遇 · 借橡皮的少年',
+    description: '2019年秋，高二分班第一天，苏晚回头问后桌借橡皮，指尖相触的瞬间，两人都红了耳根。',
+    chapter: '序章',
+    time: '2019年9月 · 高二分班第一天',
+    icon: '✏️',
+  },
+  {
+    id: 'memory_graduation_avoid',
+    name: '错过 · 校门口的转身',
+    description: '2020年7月，填志愿那天，在校门口看到彼此，却都选择了转身离开。',
+    chapter: '序章',
+    time: '2020年7月 · 填志愿日',
+    icon: '🚪',
+  },
+  {
+    id: 'memory_cold_war_corridor',
+    name: '冷战 · 走廊上的沉默',
+    description: '2020年5月，高考前，苏晚在走廊叫住林屿，他面无表情地走了过去，身后传来轻轻的抽泣。',
+    chapter: '序章',
+    time: '2020年5月 · 高考前',
+    icon: '🌧️',
+  },
+  {
+    id: 'memory_passing_notes',
+    name: '暗号 · 「麻烦啦」与「不麻烦」',
+    description: '2019年11月，晚自习传纸条，从此「麻烦啦」和「不麻烦」成了只属于他们的秘密暗号。',
+    chapter: '第一卷',
+    time: '2019年11月',
+    icon: '📃',
+  },
+  {
+    id: 'memory_note_promise',
+    name: '约定 · 高考后一起看海',
+    description: '2020年2月，高三晚自习偷偷传纸条，约定高考后一起去有灯塔的海滩。那是最灰暗日子里最明亮的瞬间。',
+    chapter: '第一卷',
+    time: '2020年2月',
+    icon: '🌊',
+  },
+  {
+    id: 'memory_blocked_wechat',
+    name: '断联 · 拉黑与反复的好友申请',
+    description: '2020年7月，苏晚哭着拉黑了林屿的微信。林屿从医院回来后反复发好友申请，全部失败。',
+    chapter: '第一卷',
+    time: '2020年7月 · 高考结束后',
+    icon: '📱',
+  },
+]
+
+/**
+ * 真相时间线（收集率100%解锁）
+ * 按时间顺序排列，完整还原当年误会的全流程
+ */
+const truthTimeline = [
+  {
+    time: '2019年9月',
+    title: '文理分班初遇',
+    desc: '林屿和苏晚成为前后桌，一块橡皮开启了一整段故事。',
+    icon: '✏️',
+  },
+  {
+    time: '2019年11月',
+    title: '传纸条的日子',
+    desc: '「麻烦啦」和「不麻烦」成了两人的秘密暗号，青涩的心动在纸条间悄然生长。',
+    icon: '📃',
+  },
+  {
+    time: '2020年2月',
+    title: '看海的约定',
+    desc: '高三晚自习，林屿递来纸条：「高考完了我们去看海吧。」苏晚回复：「好！说好了不许反悔。」',
+    icon: '🌊',
+  },
+  {
+    time: '2020年3月',
+    title: '母亲的约谈',
+    desc: '苏晚母亲发现早恋，私下约见林屿：「你家境普通，别耽误苏晚的人生。」林屿的自信被彻底击碎。',
+    icon: '💔',
+  },
+  {
+    time: '2020年3月',
+    title: '奶奶确诊肺癌',
+    desc: '林屿奶奶查出肺癌，家里倾尽积蓄。经济压力与母亲的话交织，他开始刻意疏远苏晚。',
+    icon: '🏥',
+  },
+  {
+    time: '2020年4月',
+    title: '闺蜜的照片',
+    desc: '苏晚一模失利被禁足。闺蜜拍到林屿陪表妹逛商场的照片，谎称「他和别的女生在一起了」。',
+    icon: '📸',
+  },
+  {
+    time: '2020年5月',
+    title: '走廊上的冷战',
+    desc: '苏晚在走廊拦住林屿想要解释，他面无表情地走开。她不知道他刚接到奶奶手术的电话。',
+    icon: '🌧️',
+  },
+  {
+    time: '2020年5月',
+    title: '错过的纸条',
+    desc: '苏晚写纸条质问，林屿刚看到就接到医院紧急电话。三天后回校，他选择继续沉默。',
+    icon: '📝',
+  },
+  {
+    time: '2020年6月',
+    title: '分手信',
+    desc: '高考前一周，苏晚将分手信夹在林屿的练习册里。他看到时已是高考后，一切为时已晚。',
+    icon: '✉️',
+  },
+  {
+    time: '2020年7月',
+    title: '拉黑与断联',
+    desc: '苏晚拉黑了林屿的微信。林屿反复发好友申请，全部失败。他们彻底消失在彼此的世界里。',
+    icon: '🚫',
+  },
+  {
+    time: '2020年7月',
+    title: '被改写的志愿',
+    desc: '苏晚被逼改填北大志愿；林屿为全额奖学金留在本地。一南一北，四年断联。',
+    icon: '📋',
+  },
+  {
+    time: '2024年6月',
+    title: '入职日的重逢',
+    desc: '四年后，两人在同一家公司的培训室再次相遇。四目相对的瞬间，所有回忆翻涌而来。',
+    icon: '🏢',
+  },
+]
+
+export { cluesData, memoriesData, truthTimeline }
